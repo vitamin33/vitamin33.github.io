@@ -1822,12 +1822,17 @@
         "level": 1
       },
       {
-        "count": 15,
+        "count": 11,
         "date": "2026-12-06",
+        "level": 1
+      },
+      {
+        "count": 8,
+        "date": "2026-12-07",
         "level": 1
       }
     ],
-    "total": 8567
+    "total": 8571
   },
   "cta": {
     "cv_url": null,
@@ -1875,10 +1880,10 @@
       "url": "https://github.com/vitamin33/vitamin33.github.io"
     }
   ],
-  "generated_at": "2026-12-06T22:48:09Z",
+  "generated_at": "2026-12-07T15:15:08Z",
   "kpis": {
     "clones_14d": 0,
-    "contributions_365d": 8567,
+    "contributions_365d": 8571,
     "followers": 4,
     "stars_total": 6,
     "tracking_since": "2026-06-17",
